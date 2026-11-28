@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@source "../index.html";
+@source "../js/main.js";
+
+@theme {
+  --color-twilight: #14251B;
+  --color-twilight-card: #1D3326;
+  --color-mauve: #5B7262;
+  --color-lilac: #BFD8B0;
+  --color-peach: #E2F1D4;
+  --color-coral: #3E7B3A;
+  --color-coral-hover: #32662F;
+  --color-canvas: #F6FAF2;
+  --color-canvas-subtle: #EEF5E7;
+  --color-border-subtle: #DCE8D2;
+
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, sans-serif;
+  --font-mono: "DM Mono", monospace;
+
+  --shadow-soft: 0 8px 30px rgba(20, 37, 27, 0.05);
+  --shadow-card: 0 12px 36px rgba(20, 37, 27, 0.07);
+  --shadow-hover: 0 20px 48px rgba(62, 123, 58, 0.22);
+  --shadow-glass: 0 8px 32px 0 rgba(91, 114, 98, 0.12);
+  --shadow-speech: 0 12px 28px -4px rgba(62, 123, 58, 0.3), 0 8px 12px -6px rgba(20, 37, 27, 0.15);
+  --shadow-glow-coral: 0 0 35px rgba(62, 123, 58, 0.4);
+  --shadow-curtain: 0 -24px 60px rgba(20, 37, 27, 0.22);
+  --shadow-stack: 0 -8px 25px rgba(20, 37, 27, 0.08), 0 15px 35px rgba(20, 37, 27, 0.05);
+  --shadow-dock-active: 0 0 0 2px #3E7B3A, 0 8px 24px rgba(62, 123, 58, 0.35);
+
+  --animate-bounce-gentle: float 3.5s ease-in-out infinite;
+  --animate-marquee: marquee 26s linear infinite;
+  --animate-float-1: floatSticker1 6s ease-in-out infinite;
+  --animate-float-2: floatSticker2 7.5s ease-in-out infinite;
+  --animate-float-3: floatSticker3 8.5s ease-in-out infinite;
+
+  @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+  @keyframes marquee { 0% { transform: translateX(0%); } 100% { transform: translateX(-50%); } }
+  @keyframes floatSticker1 { 0%, 100% { transform: translateY(0px) rotate(-3deg); } 50% { transform: translateY(-14px) rotate(2deg); } }
+  @keyframes floatSticker2 { 0%, 100% { transform: translateY(0px) rotate(4deg); } 50% { transform: translateY(-18px) rotate(-3deg); } }
+  @keyframes floatSticker3 { 0%, 100% { transform: translateY(0px) rotate(-2deg); } 50% { transform: translateY(-12px) rotate(3deg); } }
+}
+
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button { border-color: var(--color-gray-200, currentColor); }
+  button:not(:disabled), [role="button"]:not(:disabled) { cursor: pointer; }
+}
+
+@import "./base.css";
+@import "./hero.css";
+@import "./sections.css";
